@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #111;
+}
+
+header {
+  background: #0b3d91;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 85px;       
+  width: auto;
+  border-radius: 50px; 
+}
+
+.logo h1 {
+  font-size: 1.4rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  color: #00aaff;
+}
+
+.search-section {
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.search-section input {
+  padding: 10px;
+  width: 300px;
+  border: 2px solid #0b3d91;
+  border-radius: 6px;
+  outline: none;
+}
+
+.search-section button {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-section button:hover {
+  background: #0077cc;
+}
+
+main {
+  padding: 40px 60px;
+}
+
+main h2 {
+  color: #0b3d91;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0b3d91;
+  color: white;
+  margin-top: 40px;
+}
